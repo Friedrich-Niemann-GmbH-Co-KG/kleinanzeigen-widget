@@ -1,5 +1,13 @@
 [
   {
+    "id": "3493570762",
+    "titel": "Steinrex Kleinkran basic 2.0",
+    "preis": "16.850,00 €",
+    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a77c25f5-2e30-431d-b78f-c904f7618b9d?rule=$_57.AUTO",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/steinrex-kleinkran-basic-2-0/3493570762-276-26495",
+    "category": "Nutzfahrzeuge & Anhänger"
+  },
+  {
     "id": "3547472238",
     "titel": "Manitou MT 732 ST3B Comfort",
     "preis": "47.481,00 €",
@@ -173,14 +181,6 @@
     "preis": "10.413,00 €",
     "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdbc0062-230e-427b-b4fe-272193a4addc?rule=$_57.AUTO",
     "url": "https://www.kleinanzeigen.de/s-anzeige/allu-vs-3-05-fs15-siebschaufel-baujahr-2023/3496221637-276-705",
-    "category": "Nutzfahrzeuge & Anhänger"
-  },
-  {
-    "id": "3493570762",
-    "titel": "Steinrex Kleinkran basic 2.0",
-    "preis": "16.850,00 €",
-    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a77c25f5-2e30-431d-b78f-c904f7618b9d?rule=$_57.AUTO",
-    "url": "https://www.kleinanzeigen.de/s-anzeige/steinrex-kleinkran-basic-2-0/3493570762-276-26495",
     "category": "Nutzfahrzeuge & Anhänger"
   }
 ]
