@@ -1,5 +1,13 @@
 [
   {
+    "id": "3496221637",
+    "titel": "ALLU VS 3-05 FS15 Siebschaufel – Baujahr 2023",
+    "preis": "10.413,00 €",
+    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdbc0062-230e-427b-b4fe-272193a4addc?rule=$_57.AUTO",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/allu-vs-3-05-fs15-siebschaufel-baujahr-2023/3496221637-276-705",
+    "category": "Nutzfahrzeuge & Anhänger"
+  },
+  {
     "id": "3493570762",
     "titel": "Steinrex Kleinkran basic 2.0",
     "preis": "16.850,00 €",
@@ -174,13 +182,5 @@
     "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d6957b0-3817-4c8b-a81d-aa450d5f7e76?rule=$_57.AUTO",
     "url": "https://www.kleinanzeigen.de/s-anzeige/norton-baukreissaege-cwt-450/3553960981-84-3407",
     "category": "Heimwerken"
-  },
-  {
-    "id": "3496221637",
-    "titel": "ALLU VS 3-05 FS15 Siebschaufel – Baujahr 2023",
-    "preis": "10.413,00 €",
-    "bild": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdbc0062-230e-427b-b4fe-272193a4addc?rule=$_57.AUTO",
-    "url": "https://www.kleinanzeigen.de/s-anzeige/allu-vs-3-05-fs15-siebschaufel-baujahr-2023/3496221637-276-705",
-    "category": "Nutzfahrzeuge & Anhänger"
   }
 ]
